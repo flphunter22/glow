@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glow Life - Massageador Facial</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-gray-800 font-sans">
+  <!-- Hero -->
+  <section class="text-center py-12 px-6 bg-gradient-to-b from-pink-100 to-white">
+    <h1 class="text-3xl md:text-5xl font-bold mb-4">Sua pele mais firme e radiante em minutos por dia ✨</h1>
+    <p class="text-lg md:text-xl mb-6">Massageador facial portátil com tecnologia sônica para renovar sua pele em casa.</p>
+    <a href="#oferta" class="bg-pink-500 text-white px-6 py-3 rounded-full font-semibold shadow hover:bg-pink-600">Quero o meu agora</a>
+    <div class="mt-8">
+      <img src="https://via.placeholder.com/400x300.png?text=Produto" alt="Massageador Facial" class="mx-auto rounded-lg shadow">
+    </div>
+  </section>
+
+  <!-- Benefícios -->
+  <section class="py-12 px-6 max-w-5xl mx-auto">
+    <h2 class="text-2xl font-bold text-center mb-8">Benefícios</h2>
+    <div class="grid md:grid-cols-3 gap-8 text-center">
+      <div>
+        <span class="text-4xl">✨</span>
+        <h3 class="font-semibold mt-2">Pele iluminada</h3>
+        <p>Pele mais firme e saudável com uso diário.</p>
+      </div>
+      <div>
+        <span class="text-4xl">🚫</span>
+        <h3 class="font-semibold mt-2">Reduz linhas finas</h3>
+        <p>Diminui olheiras e linhas de expressão.</p>
+      </div>
+      <div>
+        <span class="text-4xl">🔋</span>
+        <h3 class="font-semibold mt-2">Portátil e prático</h3>
+        <p>Carregamento USB e design leve.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Depoimentos -->
+  <section class="bg-gray-50 py-12 px-6">
+    <h2 class="text-2xl font-bold text-center mb-8">O que nossos clientes dizem</h2>
+    <div class="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+      <div class="bg-white p-4 rounded-xl shadow">
+        <p class="text-sm italic">“Produto excelente, chegou rápido e já senti diferença na pele.”</p>
+        <p class="mt-2 font-semibold">⭐⭐⭐⭐⭐ – Ana P.</p>
+      </div>
+      <div class="bg-white p-4 rounded-xl shadow">
+        <p class="text-sm italic">“Bom custo-benefício, uso todos os dias antes do creme.”</p>
+        <p class="mt-2 font-semibold">⭐⭐⭐⭐☆ – Camila S.</p>
+      </div>
+      <div class="bg-white p-4 rounded-xl shadow">
+        <p class="text-sm italic">“Já recomendei para minhas amigas, muito relaxante!”</p>
+        <p class="mt-2 font-semibold">⭐⭐⭐⭐⭐ – Juliana R.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Oferta -->
+  <section id="oferta" class="py-12 px-6 text-center bg-pink-50">
+    <h2 class="text-3xl font-bold mb-4">Oferta Especial</h2>
+    <p class="text-lg mb-2">De <span class="line-through">R$ 249,00</span> por apenas <span class="text-pink-600 font-bold">R$ 149,00</span></p>
+    <p class="mb-6">Frete grátis para todo o Brasil. Promoção por tempo limitado!</p>
+    <a href="#checkout" class="bg-pink-500 text-white px-8 py-4 rounded-full font-bold shadow hover:bg-pink-600">Garantir meu desconto agora</a>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-12 px-6 max-w-3xl mx-auto">
+    <h2 class="text-2xl font-bold text-center mb-8">Perguntas Frequentes</h2>
+    <div class="space-y-6">
+      <div>
+        <h3 class="font-semibold">Em quanto tempo vejo resultado?</h3>
+        <p>Em até 14 dias já é possível notar a pele mais firme e iluminada.</p>
+      </div>
+      <div>
+        <h3 class="font-semibold">Posso usar todos os dias?</h3>
+        <p>Sim, o uso diário é recomendado para melhores resultados.</p>
+      </div>
+      <div>
+        <h3 class="font-semibold">É seguro para todos os tipos de pele?</h3>
+        <p>Sim, o produto é dermatologicamente seguro e indicado para todos os tipos de pele.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="bg-gray-100 py-6 text-center text-sm text-gray-600">
+    <p>© 2025 Glow Life. Todos os direitos reservados.</p>
+    <p>7 dias para testar ou seu dinheiro de volta.</p>
+  </footer>
+</body>
+</html>
